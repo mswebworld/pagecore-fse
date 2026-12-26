@@ -1,0 +1,114 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.0/theme.json",
+  "version": 3,
+  "title": "Space Grotesk + Inter",
+  "settings": {
+    "typography": {
+      "fontFamilies": [
+        {
+          "name": "Space Grotesk",
+          "slug": "space-grotesk",
+          "fontFamily": "\"Space Grotesk\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Space Grotesk",
+              "fontStyle": "normal",
+              "fontWeight": "300 700",
+              "src": [
+                "file:./assets/fonts/space-grotesk/space-grotesk-variable.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Inter",
+          "slug": "inter",
+          "fontFamily": "\"Inter\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Inter",
+              "fontStyle": "normal",
+              "fontWeight": "100 900",
+              "src": [
+                "file:./assets/fonts/inter/inter-normal-variable.woff2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "styles": {
+    "typography": {
+      "fontFamily": "var:preset|font-family|inter",
+      "fontWeight": "400",
+      "lineHeight": "1.65"
+    },
+    "elements": {
+      "h1": {
+        "typography": {
+          "fontWeight": "700",
+          "letterSpacing": "-0.025em"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontWeight": "700",
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontWeight": "600",
+          "letterSpacing": "-0.015em"
+        }
+      },
+      "h4": {
+        "typography": {
+          "fontWeight": "600",
+          "letterSpacing": "-0.01em"
+        }
+      },
+      "h5": {
+        "typography": {
+          "fontWeight": "600"
+        }
+      },
+      "h6": {
+        "typography": {
+          "fontWeight": "600"
+        }
+      },
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|space-grotesk"
+        }
+      },
+      "button": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|inter",
+          "fontWeight": "600"
+        }
+      }
+    },
+    "blocks": {
+      "core/site-title": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|space-grotesk",
+          "fontWeight": "700"
+        }
+      },
+      "core/navigation": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|inter"
+        }
+      },
+      "core/button": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|inter",
+          "fontWeight": "600"
+        }
+      }
+    }
+  }
+}

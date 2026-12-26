@@ -1,0 +1,91 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.0/theme.json",
+  "version": 3,
+  "title": "Graphite Blue",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "pc-accent",
+          "name": "Accent",
+          "color": "#334155"
+        },
+        {
+          "slug": "pc-accent-dark",
+          "name": "Accent Dark",
+          "color": "#1E293B"
+        },
+        {
+          "slug": "pc-accent-light",
+          "name": "Accent Light",
+          "color": "#E8EDF3"
+        },
+        {
+          "slug": "pc-accent-text",
+          "name": "Accent Text",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "pc-background",
+          "name": "Body Background",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "pc-section",
+          "name": "Section Background",
+          "color": "#F4F6F8"
+        },
+        {
+          "slug": "pc-border",
+          "name": "Border",
+          "color": "#DDE2E8"
+        },
+        {
+          "slug": "pc-headings",
+          "name": "Headings",
+          "color": "#111827"
+        },
+        {
+          "slug": "pc-text",
+          "name": "Text",
+          "color": "#475569"
+        },
+        {
+          "slug": "pc-link",
+          "name": "Link",
+          "color": "#1E3A5F"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|pc-background",
+      "text": "var:preset|color|pc-text"
+    },
+    "elements": {
+      "button": {
+        "color": {
+          "background": "var:preset|color|pc-accent",
+          "text": "var:preset|color|pc-accent-text"
+        },
+        ":hover": {
+          "color": {
+            "background": "var:preset|color|pc-accent-dark",
+            "text": "var:preset|color|pc-accent-text"
+          }
+        }
+      },
+      "heading": {
+        "color": {
+          "text": "var:preset|color|pc-headings"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var:preset|color|pc-link"
+        }
+      }
+    }
+  }
+}

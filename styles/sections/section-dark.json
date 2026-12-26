@@ -1,0 +1,59 @@
+{
+    "$schema": "https://schemas.wp.org/wp/7.0/theme.json",
+    "version": 3,
+    "slug": "pc-dark-section",
+    "title": "Dark",
+    "blockTypes": [
+        "core/group"
+    ],
+    "styles": {
+        "color": {
+            "background": "var:preset|color|pc-headings",
+            "text": "var:preset|color|pc-background"
+        },
+        "elements": {
+            "heading": {
+                "color": {
+                    "text": "var:preset|color|pc-background"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var:preset|color|pc-accent-text"
+                }
+            }
+        },
+        "blocks": {
+            "core/paragraph": {
+                "color": {
+                    "text": "var:preset|color|pc-background"
+                }
+            },
+            "core/heading": {
+                "color": {
+                    "text": "var:preset|color|pc-background"
+                }
+            },
+            "core/button": {
+                "color": {
+                    "background": "var:preset|color|pc-accent",
+                    "text": "var:preset|color|pc-accent-text"
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var:preset|color|pc-accent-dark",
+                        "text": "var:preset|color|pc-accent-text"
+                    },
+                    "border": {
+                        "color": "transparent"
+                    }
+                }
+            },
+            "core/separator": {
+                "color": {
+                    "background": "var:preset|color|pc-border"
+                }
+            }
+        }
+    }
+}

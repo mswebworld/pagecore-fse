@@ -1,0 +1,147 @@
+{
+    "$schema": "https://schemas.wp.org/wp/7.0/theme.json",
+    "version": 3,
+    "slug": "section-1",
+    "title": "Soft",
+    "blockTypes": [
+        "core/group",
+        "core/columns",
+        "core/column"
+    ],
+    "styles": {
+        "color": {
+            "background": "var:preset|color|pc-section",
+            "text": "var:preset|color|pc-text"
+        },
+        "elements": {
+            "heading": {
+                "color": {
+                    "text": "var:preset|color|pc-headings"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var:preset|color|pc-link"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var:preset|color|pc-accent-dark"
+                    }
+                }
+            }
+        },
+        "blocks": {
+            "core/separator": {
+                "color": {
+                    "text": "var:preset|color|pc-border"
+                }
+            },
+            "core/site-title": {
+                "color": {
+                    "text": "var:preset|color|pc-headings"
+                },
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "currentColor"
+                        }
+                    }
+                }
+            },
+            "core/post-author-name": {
+                "color": {
+                    "text": "currentColor"
+                },
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "currentColor"
+                        }
+                    }
+                }
+            },
+            "core/post-date": {
+                "color": {
+                    "text": "var:preset|color|pc-text"
+                },
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "currentColor"
+                        }
+                    }
+                }
+            },
+            "core/post-terms": {
+                "color": {
+                    "text": "currentColor"
+                },
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "currentColor"
+                        }
+                    }
+                }
+            },
+            "core/comment-author-name": {
+                "color": {
+                    "text": "currentColor"
+                },
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "currentColor"
+                        }
+                    }
+                }
+            },
+            "core/comment-date": {
+                "color": {
+                    "text": "var:preset|color|pc-text"
+                },
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "currentColor"
+                        }
+                    }
+                }
+            },
+            "core/comment-edit-link": {
+                "color": {
+                    "text": "currentColor"
+                },
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "currentColor"
+                        }
+                    }
+                }
+            },
+            "core/comment-reply-link": {
+                "color": {
+                    "text": "currentColor"
+                },
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "currentColor"
+                        }
+                    }
+                }
+            },
+            "core/pullquote": {
+                "color": {
+                    "text": "currentColor"
+                }
+            },
+            "core/quote": {
+                "color": {
+                    "text": "currentColor"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,90 @@
+{
+    "$schema": "https://schemas.wp.org/wp/7.0/theme.json",
+    "version": 3,
+    "slug": "pc-accent-section",
+    "title": "Accent",
+    "blockTypes": [
+        "core/group"
+    ],
+    "styles": {
+        "color": {
+            "background": "var:preset|color|pc-accent",
+            "text": "var:preset|color|pc-accent-text"
+        },
+        "elements": {
+            "heading": {
+                "color": {
+                    "text": "var:preset|color|pc-accent-text"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var:preset|color|pc-accent-text"
+                }
+            },
+            "caption": {
+                "color": {
+                    "text": "var:preset|color|pc-accent-text"
+                }
+            },
+            "cite": {
+                "color": {
+                    "text": "var:preset|color|pc-accent-text"
+                }
+            },
+            "button": {
+                ":hover": {
+                    "border": {
+                        "color": "var:preset|color|pc-accent-text",
+                        "style": "solid",
+                        "width": "1px"
+                    }
+                },
+                ":focus": {
+                    "border": {
+                        "color": "var:preset|color|pc-accent-text",
+                        "style": "solid",
+                        "width": "1px"
+                    }
+                },
+                ":focus-visible": {
+                    "border": {
+                        "color": "var:preset|color|pc-accent-text",
+                        "style": "solid",
+                        "width": "1px"
+                    }
+                },
+                ":active": {
+                    "border": {
+                        "color": "var:preset|color|pc-accent-text",
+                        "style": "solid",
+                        "width": "1px"
+                    }
+                }
+            }
+        },
+        "blocks": {
+            "core/paragraph": {
+                "color": {
+                    "text": "var:preset|color|pc-accent-text"
+                }
+            },
+            "core/heading": {
+                "color": {
+                    "text": "var:preset|color|pc-accent-text"
+                }
+            },
+            "core/button": {
+                "color": {
+                    "background": "var:preset|color|pc-accent-dark",
+                    "text": "var:preset|color|pc-accent-text"
+                }
+            },
+            "core/separator": {
+                "color": {
+                    "background": "var:preset|color|pc-accent-text"
+                }
+            }
+        }
+    }
+}
