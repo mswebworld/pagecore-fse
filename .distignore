@@ -1,0 +1,17 @@
+# Files that stay on GitHub and never go to WordPress.org.
+/.git
+/.github
+/.gitignore
+/.distignore
+/.wordpress-org
+/README.md
+/package-lock.json
+.DS_Store
+__MACOSX
+node_modules
+*.zip
+*.log
+*.bak
+*.orig
+*.tmp
+.env
